@@ -16,7 +16,7 @@
 
 ## 怎么用（无需安装、无需联网）
 
-1. **推荐前往 [Releases 下载页](https://github.com/liujnm388-bot/vibe-xiaoqisi/releases/tag/800-v1.0.0)** 下载附件 `800-questions-practice-v1.0.0.zip` 并解压（也可在仓库主页点击 `Code` -> `Download ZIP`，或点进具体 `.html` 文件下载单文件到本地）。
+1. **推荐前往 [Releases 下载页](https://github.com/liujnm388-kaoyan/vibe-xiaoqisi/releases/tag/800-v1.0.0)** 下载附件 `800-questions-practice-v1.0.0.zip` 并解压（也可在仓库主页点击 `Code` -> `Download ZIP`，或点进具体 `.html` 文件下载单文件到本地）。
 2. 进入 `800/` 文件夹，**直接双击任意 `.html` 文件**，用系统默认浏览器（Chrome / Edge / Safari 等）打开即可开始刷题。
 3. **离线与数据存储**：
    - 三个文件均为单文件 HTML，无外部依赖，断网也能正常使用。

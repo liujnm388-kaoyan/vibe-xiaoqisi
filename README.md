@@ -20,8 +20,8 @@
 
 ## 使用
 
-- **6级600分大佬做题skills（`6级600分大佬做题skills/`）**：在线可直接点击进入各章节阅读，或将 `SKILL.md` 发给 AI 智能体辅助讲题；离线保存请前往 [Releases 下载页（cet6-v1.0）](https://github.com/liujnm388-bot/vibe-xiaoqisi/releases/tag/cet6-v1.0) 下载 `CET6-600-Skills-v1.0.zip`。
-- **党的知识八百问刷题工具（`800/`）**：**推荐前往 [Releases 下载页](https://github.com/liujnm388-bot/vibe-xiaoqisi/releases/tag/800-v1.0.0)** 下载 `800-questions-practice-v1.0.0.zip` 并解压（或直接下载单个 `.html` 文件）后，**本地直接双击 `.html` 文件**即可在浏览器打开使用，无需联网、无需安装任何软件；详细规则见 [800/README.md](./800/README.md)。
+- **6级600分大佬做题skills（`6级600分大佬做题skills/`）**：在线可直接点击进入各章节阅读，或将 `SKILL.md` 发给 AI 智能体辅助讲题；离线保存请前往 [Releases 下载页（cet6-v1.0）](https://github.com/liujnm388-kaoyan/vibe-xiaoqisi/releases/tag/cet6-v1.0) 下载 `CET6-600-Skills-v1.0.zip`。
+- **党的知识八百问刷题工具（`800/`）**：**推荐前往 [Releases 下载页](https://github.com/liujnm388-kaoyan/vibe-xiaoqisi/releases/tag/800-v1.0.0)** 下载 `800-questions-practice-v1.0.0.zip` 并解压（或直接下载单个 `.html` 文件）后，**本地直接双击 `.html` 文件**即可在浏览器打开使用，无需联网、无需安装任何软件；详细规则见 [800/README.md](./800/README.md)。
 - **校徽校名标识系统制作文件**：下载对应 ZIP 后解压即可查看。标识的使用请遵守学校视觉形象识别系统及相关规定。
 
 ## 隐私与版权

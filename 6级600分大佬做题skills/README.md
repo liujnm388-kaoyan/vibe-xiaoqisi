@@ -19,7 +19,7 @@
 
 在线看：直接点下面的章节，全部公开。
 
-下载保存：去仓库的 [**Releases 页面（cet6-v1.0）**](https://github.com/liujnm388-bot/vibe-xiaoqisi/releases/tag/cet6-v1.0) 下载 `CET6-600-Skills-v1.0.zip` 离线保存版。下载次数会在那里统计，你的每一次下载我都能看到，也是对我最大的支持。
+下载保存：去仓库的 [**Releases 页面（cet6-v1.0）**](https://github.com/liujnm388-kaoyan/vibe-xiaoqisi/releases/tag/cet6-v1.0) 下载 `CET6-600-Skills-v1.0.zip` 离线保存版。下载次数会在那里统计，你的每一次下载我都能看到，也是对我最大的支持。
 
 用 AI 学：把 `SKILL.md` 发给你的 AI 智能体，让它按这套方法带你做题、讲题。
 
